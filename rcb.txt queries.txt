@@ -1,0 +1,19 @@
+// 1) Players with more than 4000 runs
+// Paste into Compass:
+{ "runs": { "$gt": 4000 } }      
+
+// 2) Bowlers with more than 50 wickets
+// Paste into Compass:
+{ "role": "Bowler", "wickets": { "$gt": 50 } }
+
+// 3) Allrounders who have 20+ wickets AND strike rate above 140
+// Paste into Compass:
+{ "role": "Allrounder", "wickets": { "$gt": 20 }, "strike_rate": { "$gt": 140 } }
+
+// 4) Wicketkeepers with more than 2000 runs
+// Paste into Compass:
+{ "role": "Wicketkeeper", "runs": { "$gt": 2000 } }
+
+// 5) Players  with batting average above 30
+// Paste into Compass:
+{ "batting_avg": { "$gt": 30 } }
